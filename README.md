@@ -1,9 +1,5 @@
 # Guesstimate
 
-![Guesstimate demo](docs/demo.gif)
-
-*The demo above was recorded and edited by AI with [OpenScreen](https://github.com/getopenscreen/openscreen), a free, open-source screen recorder and editor. See [Credits](#credits).*
-
 ## Why Fermi-style reasoning
 
 Fermi estimation turns "I have no idea" into a number you can defend. Split a hard question into pieces you can estimate, make an assumption for each one, combine them, and sanity-check the result. Aim for a range, not a single number. When you miss, the steps show you which assumption to question, so the next guess is better.
