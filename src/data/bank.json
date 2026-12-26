@@ -1,0 +1,225 @@
+[
+  {
+    "id": "bank-everyday-blinks",
+    "category": "Everyday Life",
+    "prompt": "Roughly how many times does an average adult blink in one day?",
+    "targetUnit": "blinks",
+    "assumptions": [
+      { "name": "one day", "value": 1, "unit": "day", "op": "multiply", "why": "The period we are measuring." },
+      { "name": "waking hours per day", "value": 16, "unit": "hours/day", "op": "multiply", "why": "About 8 hours of sleep leaves about 16 awake (approximate)." },
+      { "name": "minutes in an hour", "value": 60, "unit": "minutes/hour", "op": "multiply", "why": "Unit conversion." },
+      { "name": "blink rate", "value": 15, "unit": "blinks/minute", "op": "multiply", "why": "Adults blink roughly 10 to 20 times a minute (approximate)." }
+    ],
+    "hints": [
+      "Work out how many minutes you are awake, then multiply by how often you blink per minute.",
+      "People blink roughly 10 to 20 times per minute while awake.",
+      "At about 15 blinks per minute, a single awake hour is already about 900 blinks."
+    ],
+    "sanityCheck": "About one blink every 4 seconds while awake gives roughly 14,000 a day (approximate).",
+    "source": "bank"
+  },
+  {
+    "id": "bank-everyday-sleep",
+    "category": "Everyday Life",
+    "prompt": "About how many hours does a person spend asleep over an 80-year lifetime?",
+    "targetUnit": "hours",
+    "assumptions": [
+      { "name": "a lifetime", "value": 80, "unit": "years", "op": "multiply", "why": "A typical life expectancy in many countries (approximate)." },
+      { "name": "days in a year", "value": 365, "unit": "days/year", "op": "multiply", "why": "Unit conversion." },
+      { "name": "hours of sleep per day", "value": 8, "unit": "hours/day", "op": "multiply", "why": "Adults average about 7 to 9 hours of sleep (approximate)." }
+    ],
+    "hints": [
+      "Convert a lifetime into days, then multiply by the hours you sleep each day.",
+      "Most adults sleep somewhere between 7 and 9 hours a night.",
+      "A lifetime of 80 years is about 700,000 hours, and sleep takes roughly a third of that."
+    ],
+    "sanityCheck": "A third of a roughly 700,000-hour life is about 233,000 hours (approximate).",
+    "source": "bank"
+  },
+  {
+    "id": "bank-science-breaths",
+    "category": "Science & Nature",
+    "prompt": "Roughly how many breaths does a resting adult take in one year?",
+    "targetUnit": "breaths",
+    "assumptions": [
+      { "name": "one year", "value": 1, "unit": "year", "op": "multiply", "why": "The period we are measuring." },
+      { "name": "days in a year", "value": 365, "unit": "days/year", "op": "multiply", "why": "Unit conversion." },
+      { "name": "hours in a day", "value": 24, "unit": "hours/day", "op": "multiply", "why": "Unit conversion." },
+      { "name": "minutes in an hour", "value": 60, "unit": "minutes/hour", "op": "multiply", "why": "Unit conversion." },
+      { "name": "breathing rate", "value": 14, "unit": "breaths/minute", "op": "multiply", "why": "Resting adults breathe about 12 to 16 times a minute (approximate)." }
+    ],
+    "hints": [
+      "Turn a year into minutes, then multiply by breaths per minute.",
+      "A resting adult breathes about 12 to 20 times per minute.",
+      "A year has about 525,600 minutes, so even 10 breaths a minute is over 5 million."
+    ],
+    "sanityCheck": "About 14 breaths a minute is roughly 20,000 a day, or about 7 million a year (approximate).",
+    "source": "bank"
+  },
+  {
+    "id": "bank-science-trees",
+    "category": "Science & Nature",
+    "prompt": "About how many trees does it take to absorb the CO2 one car emits in a year?",
+    "targetUnit": "trees",
+    "assumptions": [
+      { "name": "one car", "value": 1, "unit": "car", "op": "multiply", "why": "The thing we are offsetting." },
+      { "name": "CO2 emitted per car per year", "value": 4600, "unit": "kg/car", "op": "multiply", "why": "A typical passenger car emits about 4.6 metric tons a year (approximate)." },
+      { "name": "CO2 absorbed per tree per year", "value": 22, "unit": "kg/tree", "op": "divide", "why": "A mature tree absorbs on the order of 10 to 30 kg a year (approximate)." }
+    ],
+    "hints": [
+      "Find how much CO2 a car puts out in a year, then divide by how much one tree absorbs in a year.",
+      "A mature tree absorbs roughly 10 to 30 kilograms of CO2 per year.",
+      "A typical passenger car emits about 4.6 metric tons of CO2 a year."
+    ],
+    "sanityCheck": "Around 200 trees per car, which shows why planting trees alone cannot cancel out driving (approximate).",
+    "source": "bank"
+  },
+  {
+    "id": "bank-money-coffeeshop",
+    "category": "Money & Business",
+    "prompt": "Roughly how much money does a busy neighborhood coffee shop take in over one year?",
+    "targetUnit": "dollars/year",
+    "assumptions": [
+      { "name": "one coffee shop", "value": 1, "unit": "shop", "op": "multiply", "why": "The business we are measuring." },
+      { "name": "customers per day", "value": 300, "unit": "customers/shop/day", "op": "multiply", "why": "A busy cafe may serve 200 to 500 people a day (approximate)." },
+      { "name": "days open per year", "value": 360, "unit": "days/year", "op": "multiply", "why": "Open nearly every day, with a few closures (approximate)." },
+      { "name": "average spend per customer", "value": 6, "unit": "dollars/customer", "op": "multiply", "why": "A drink plus a snack is usually $5 to $8 (approximate)." }
+    ],
+    "hints": [
+      "Count customers per year, then multiply by what each one spends.",
+      "A busy neighborhood cafe might serve somewhere between 200 and 500 customers a day.",
+      "At about $6 a customer, even 100 customers a day would bring in roughly $200,000 a year."
+    ],
+    "sanityCheck": "A bit over half a million dollars a year is plausible for one busy shop, before costs (approximate).",
+    "source": "bank"
+  },
+  {
+    "id": "bank-money-salons",
+    "category": "Money & Business",
+    "prompt": "About how many hair salons does a city of one million people have?",
+    "targetUnit": "salons",
+    "assumptions": [
+      { "name": "city population", "value": 1000000, "unit": "people", "op": "multiply", "why": "Given in the question." },
+      { "name": "haircuts per person per year", "value": 8, "unit": "haircuts/person/year", "op": "multiply", "why": "Many people cut hair every 6 to 8 weeks, others far less (approximate)." },
+      { "name": "haircuts one stylist does per working day", "value": 8, "unit": "haircuts/stylist/day", "op": "divide", "why": "A stylist handles roughly 6 to 10 cuts a day (approximate)." },
+      { "name": "working days per year", "value": 300, "unit": "days/year", "op": "divide", "why": "Allows for days off and holidays (approximate)." },
+      { "name": "stylists per salon", "value": 3, "unit": "stylists/salon", "op": "divide", "why": "Many salons are small, with 2 to 5 stylists (approximate)." }
+    ],
+    "hints": [
+      "Estimate the haircuts the whole city needs in a year, then how many one salon can deliver.",
+      "A stylist can handle about 6 to 10 haircuts in a working day.",
+      "If each salon did about 7,000 haircuts a year, a city needing 8 million would have around 1,100 salons."
+    ],
+    "sanityCheck": "Roughly one salon per 900 people feels about right for a city (approximate).",
+    "source": "bank"
+  },
+  {
+    "id": "bank-places-trafficlights",
+    "category": "Places & Cities",
+    "prompt": "About how many traffic lights are in a city that covers roughly 400 square kilometers?",
+    "targetUnit": "lights",
+    "assumptions": [
+      { "name": "city area", "value": 400, "unit": "km^2", "op": "multiply", "why": "Given in the question." },
+      { "name": "intersections per square kilometer", "value": 15, "unit": "intersections/km^2", "op": "multiply", "why": "Dense downtowns have far more, suburbs far fewer (approximate)." },
+      { "name": "share of intersections with a signal", "value": 0.2, "unit": "lights/intersection", "op": "multiply", "why": "Most small intersections use stop signs instead (approximate)." }
+    ],
+    "hints": [
+      "Estimate how many intersections the city has, then how many of them have a traffic signal.",
+      "Only a minority of intersections have a signal, perhaps 1 in 10 to 1 in 4.",
+      "With about 6,000 intersections, a signal at 1 in every 5 gives around 1,200 lights."
+    ],
+    "sanityCheck": "About 3 signals per square kilometer sounds right for a mixed city (approximate).",
+    "source": "bank"
+  },
+  {
+    "id": "bank-places-plaza",
+    "category": "Places & Cities",
+    "prompt": "Roughly how many people could stand in a city plaza of 10,000 square meters?",
+    "targetUnit": "people",
+    "assumptions": [
+      { "name": "plaza area", "value": 10000, "unit": "m^2", "op": "multiply", "why": "Given in the question (a 100 m by 100 m square)." },
+      { "name": "usable share of the plaza", "value": 0.6, "unit": "ratio", "op": "multiply", "why": "Fountains, benches and statues take up space (approximate)." },
+      { "name": "people per square meter", "value": 2, "unit": "people/m^2", "op": "multiply", "why": "A dense but safe crowd is about 1 to 3 people per square meter (approximate)." }
+    ],
+    "hints": [
+      "Start with the area, remove the space people cannot stand on, then multiply by how tightly people stand.",
+      "A comfortable crowd is about 1 to 3 people per square meter; above 4 or 5 becomes dangerous.",
+      "At 2 people per square meter, a fully usable 10,000 square meters would hold 20,000."
+    ],
+    "sanityCheck": "A packed concert-sized crowd of about 12,000 fits a plaza that size (approximate).",
+    "source": "bank"
+  },
+  {
+    "id": "bank-tech-emails",
+    "category": "Tech & Internet",
+    "prompt": "About how many work emails does an office worker receive in one year?",
+    "targetUnit": "emails/year",
+    "assumptions": [
+      { "name": "one office worker", "value": 1, "unit": "person", "op": "multiply", "why": "The person we are measuring." },
+      { "name": "emails received per day", "value": 100, "unit": "emails/person/day", "op": "multiply", "why": "Office workers often report 50 to 150 work emails a day (approximate)." },
+      { "name": "working days per year", "value": 250, "unit": "days/year", "op": "multiply", "why": "About 5 days a week for roughly 50 weeks (approximate)." }
+    ],
+    "hints": [
+      "Multiply emails per working day by the number of working days in a year.",
+      "Office workers commonly report somewhere between 50 and 150 work emails a day.",
+      "At 100 a day and about 250 working days, the total lands in the tens of thousands."
+    ],
+    "sanityCheck": "Around 25,000 emails a year is about 2,000 a month, which matches a busy inbox (approximate).",
+    "source": "bank"
+  },
+  {
+    "id": "bank-tech-photos",
+    "category": "Tech & Internet",
+    "prompt": "About how many gigabytes does a typical smartphone photo library take up?",
+    "targetUnit": "GB",
+    "assumptions": [
+      { "name": "one phone", "value": 1, "unit": "phone", "op": "multiply", "why": "The device we are measuring." },
+      { "name": "photos stored on the phone", "value": 5000, "unit": "photos/phone", "op": "multiply", "why": "Many people keep several thousand photos (approximate)." },
+      { "name": "size of one photo", "value": 3, "unit": "MB/photo", "op": "multiply", "why": "Modern phone photos are about 2 to 5 MB (approximate)." },
+      { "name": "megabytes in a gigabyte", "value": 1000, "unit": "MB/GB", "op": "divide", "why": "Unit conversion (decimal)." }
+    ],
+    "hints": [
+      "Estimate how many photos there are and how big each is, then convert megabytes to gigabytes.",
+      "Modern phone photos are about 2 to 5 megabytes each.",
+      "If a 128 GB phone were completely full of photos at 4 MB each, it would hold about 32,000."
+    ],
+    "sanityCheck": "About 15 GB fits comfortably on a phone with 128 GB of storage (approximate).",
+    "source": "bank"
+  },
+  {
+    "id": "bank-food-coffee",
+    "category": "Food & Drink",
+    "prompt": "Roughly how many cups of coffee does a city of one million people drink in a day?",
+    "targetUnit": "cups/day",
+    "assumptions": [
+      { "name": "city population", "value": 1000000, "unit": "people", "op": "multiply", "why": "Given in the question." },
+      { "name": "share who drink coffee", "value": 0.5, "unit": "ratio", "op": "multiply", "why": "About half of adults drink coffee regularly (approximate)." },
+      { "name": "cups per coffee drinker per day", "value": 2, "unit": "cups/person/day", "op": "multiply", "why": "Regular drinkers have about 2 to 3 cups a day (approximate)." }
+    ],
+    "hints": [
+      "Count how many people drink coffee, then multiply by how many cups each one has per day.",
+      "Roughly half of adults drink coffee, and those who do have about 2 to 3 cups a day.",
+      "If everyone drank one cup a day, a city of one million would drink one million cups."
+    ],
+    "sanityCheck": "About one cup per resident per day is a reasonable citywide average (approximate).",
+    "source": "bank"
+  },
+  {
+    "id": "bank-food-rice",
+    "category": "Food & Drink",
+    "prompt": "About how many grains of rice are in a 1 kilogram bag?",
+    "targetUnit": "grains",
+    "assumptions": [
+      { "name": "one bag of rice", "value": 1, "unit": "kg", "op": "multiply", "why": "Given in the question." },
+      { "name": "grams in a kilogram", "value": 1000, "unit": "g/kg", "op": "multiply", "why": "Unit conversion." },
+      { "name": "grains per gram", "value": 50, "unit": "grains/g", "op": "multiply", "why": "One grain of rice weighs about 0.02 grams (approximate)." }
+    ],
+    "hints": [
+      "Convert the bag to grams, then multiply by how many grains weigh one gram.",
+      "A single grain of rice weighs about 0.02 grams, which is 20 milligrams.",
+      "A rice grain is about 1/50 of a gram, so 10 grams is roughly 500 grains."
+    ],
+    "sanityCheck": "Tens of thousands of grains per kilogram matches how a bag feels in your hands (approximate).",
+    "source": "bank"
+  }
+]

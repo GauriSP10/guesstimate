@@ -1,0 +1,10 @@
+node_modules
+dist
+.idea
+.vscode
+.wrangler
+.dev.vars
+.env
+.env.*
+*.log
+*.zip
