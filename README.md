@@ -1,5 +1,21 @@
 # Guesstimate
 
+![Guesstimate demo](docs/demo.gif)
+
+## Why Fermi-style reasoning
+
+Fermi estimation turns "I have no idea" into a number you can defend. Split a hard question into pieces you can estimate, make an assumption for each one, combine them, and sanity-check the result. Aim for a range, not a single number. When you miss, the steps show you which assumption to question, so the next guess is better.
+
+What the demo shows:
+
+- A range guess in the question's unit, with the high end at most 10x the low end
+- Up to 3 progressive hints, which never change pass or fail
+- PASS or FAIL against a reference answer computed by code, never judged by AI
+- A step-by-step breakdown of how the answer adds up, with your range drawn against it
+- A session summary of every question, ready to reopen
+
+## About
+
 A puzzle-game Chrome extension (Manifest V3) that trains Fermi-style estimation.
 "How many piano tuners work in Chicago?" You give a **range**; code checks it
 against a reference answer it computed itself. Built for fun: treat every
