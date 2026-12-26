@@ -2,9 +2,9 @@
 
 A Chrome extension (Manifest V3) that trains **Fermi-style estimation**. You get a question like "How many piano tuners work in Chicago?", guess a **range**, and code checks it against a reference answer it computed itself. Built for fun: treat every answer as a good estimate, not a fact.
 
-<video src="docs/demo.mp4" controls muted width="100%"></video>
+![Guesstimate demo: three questions, hints, a miss, and the step-by-step breakdown](docs/demo.gif)
 
-**[Watch the demo video](docs/demo.mp4)**: three questions, hints, a miss, and the step-by-step breakdown. Recorded and edited by AI with [OpenScreen](https://github.com/getopenscreen/openscreen).
+*Demo recorded and edited by AI with [OpenScreen](https://github.com/getopenscreen/openscreen).*
 
 ## Why Fermi-style reasoning
 
