@@ -2,6 +2,8 @@
 
 ![Guesstimate demo](docs/demo.gif)
 
+*The demo above was recorded and edited by AI with [OpenScreen](https://github.com/getopenscreen/openscreen), a free, open-source screen recorder and editor. See [Credits](#credits).*
+
 ## Why Fermi-style reasoning
 
 Fermi estimation turns "I have no idea" into a number you can defend. Split a hard question into pieces you can estimate, make an assumption for each one, combine them, and sanity-check the result. Aim for a range, not a single number. When you miss, the steps show you which assumption to question, so the next guess is better.
@@ -139,6 +141,13 @@ revealed, even the numbers you've typed) is saved to `chrome.storage.local` and 
 See **DEPLOY.md** for the full checklist (the proxy, local testing, the Chrome Web Store listing and what to watch afterwards). **PRIVACY.md** is the privacy policy to host and link from the store listing.
 
 The one thing to remember: the proxy only answers extension IDs listed in `ALLOWED_ORIGIN` (`proxy/wrangler.toml`, comma-separated). Your unpacked copy and the Chrome Web Store version have different IDs, so list both and run `npx wrangler deploy` before you publish.
+
+## Credits
+
+- **Demo video:** recorded, edited and exported with [OpenScreen](https://github.com/getopenscreen/openscreen), a free, open-source (MIT) screen recorder and editor made by the [OpenScreen contributors](https://github.com/getopenscreen/openscreen/graphs/contributors). Thank you for building it and for exposing it to AI agents through MCP. Claude Code drove it to film the session, add the zooms and callouts, and export the GIF.
+- **Code:** written with [Claude Code](https://claude.com/claude-code).
+- **Animations:** [lottie-web](https://github.com/airbnb/lottie-web) (MIT).
+- **AI-written questions:** [Groq](https://groq.com), running the open model `openai/gpt-oss-20b`.
 
 ## License
 
